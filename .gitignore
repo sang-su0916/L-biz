@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# AI 워크스페이스 메타데이터 (기기별로 자동 생성됨 — 공유 금지)
+.aiworkspace/
+
+# 옵시디언 개인 설정 (각자 환경에서 자동 생성됨)
+.obsidian/
+
+# 옵시디언 휴지통
+.trash/
